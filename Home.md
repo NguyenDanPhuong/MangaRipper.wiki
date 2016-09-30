@@ -1,5 +1,3 @@
-Welcome to the MangaRipper wiki!
-
 MangaRipper focus on simplicity, stability, good object-oriented design.
 
 #How to use
