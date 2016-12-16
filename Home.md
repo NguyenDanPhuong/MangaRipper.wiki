@@ -1,15 +1,15 @@
 MangaRipper focus on simplicity, stability, good object-oriented design.
 
-#How to use
+# How to use
 
 ![Screenshot](https://github.com/NguyenDanPhuong/MangaRipper/wiki/Screenshot.png)
 
 1. Go to one of supported sites by click the link in bottom-left grid. 
 2. Navigate to the listing chapters page of the manga you want to download. 
 3. Copy that link to Url textbox then click Get Chappters button. 
-4. Add chapters to queue grid and press download. Downloaded images will be saved to folder in Save To textbox.
+4. Add chapters to queue grid and press download.
 
-#F.A.Q.
+# F.A.Q.
 
 Q: What's Add Prefix Counter?
 
