@@ -14,3 +14,5 @@ MangaRipper focus on simplicity, stability, good object-oriented design.
 Q: What's Add Prefix Counter?
 
 A: When a manga has some difference chapters with the same name. You can use this feature to add prefix to those chapters.
+
+Test
