@@ -2,7 +2,7 @@ MangaRipper focus on simplicity, stability, good object-oriented design.
 
 #How to use
 
-![Screenshot](./Screenshot.png)
+![Screenshot](https://github.com/NguyenDanPhuong/MangaRipper/wiki/Screenshot.png)
 
 1. Go to one of supported sites by click the link in bottom-left grid. 
 2. Navigate to the listing chapters page of the manga you want to download. 
