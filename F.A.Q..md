@@ -4,7 +4,7 @@ MangaFox returns an error when an IP has made too many connections in a short am
 
 ### Cannot start MangaRipper. The log file shows nothing!
 
-Windows blocks file download from the internet to execute. The built-in unzip function in Windows keeps blocking all extracted files from a blocked zip file (some other programs does it too).
+Windows blocks file download from the internet from running. The built-in unzip function in Windows keeps blocking all extracted files from a blocked zip file (some other programs does it too).
 
 To unblock all files please run PowerShell and execute following command: `Dir "<Path to MangaRipper folder>" -Recurse | Unblock-File`
 
