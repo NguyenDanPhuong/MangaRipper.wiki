@@ -8,9 +8,3 @@ MangaRipper focus on simplicity, stability, good object-oriented design.
 2. Navigate to the listing chapters page of the manga you want to download. 
 3. Copy that link to Url textbox then click Get Chappters button. 
 4. Add chapters to queue grid and press download.
-
-# F.A.Q.
-
-Q: What's Add Prefix Counter?
-
-A: When a manga has some difference chapters with the same name. You can use this feature to add prefix to those chapters.
