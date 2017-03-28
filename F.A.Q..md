@@ -10,3 +10,7 @@ To prevent this happened, use 7-Zip (7-zip.org) to extract files.
 
 Or to unblock all files, please run PowerShell and execute following command: `Dir "<Path to MangaRipper folder>" -Recurse | Unblock-File`
 
+### What's Add Prefix Counter?
+
+When a manga has some difference chapters with the same name. You can use this feature to add prefix to those chapters.
+
