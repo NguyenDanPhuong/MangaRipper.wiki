@@ -26,6 +26,6 @@ When a manga has some difference chapters with the same name. You can use this f
 
 When a manga has some difference chapters with the same name. You can use this feature to add the prefix to those chapters.
 
-### Download from Batoto with your personal account?
+### Download from Batoto with your personal account
 
 Open MangaRipper.Configuration with your text editor (notepad, etc) and change the default username and password with your username and password.
