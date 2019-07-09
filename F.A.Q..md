@@ -6,14 +6,10 @@ MangaFox returns an error when an IP has made too many connections in a short am
 
 Windows blocks files downloaded from the Internet from running. The built-in unzip function in Windows keeps blocking all extracted files from a blocked zip file (some other programs do it too). 
 
-To prevent this, use 7-Zip (7-zip.org) to extract files.
+To prevent this, use 7-Zip (7-zip.org) to extract files. Or right-click on the zip file, choose Property then click Unblock.
 
 Or to unblock all files, please run PowerShell and execute following command: `Dir "<Path to MangaRipper folder>" -Recurse | Unblock-File`
 
 ### What's Add Prefix Counter?
 
 When a manga has some difference chapters with the same name. You can use this feature to add the prefix to those chapters.
-
-### Download from Batoto with your personal account
-
-Open MangaRipper.Configuration with your text editor (notepad, etc) and change the default username and password with your username and password.
